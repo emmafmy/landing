@@ -1,0 +1,13 @@
+.btn-pink {
+  background: #FA8966;
+  padding: 15px 20px;
+  border-radius: 4px;
+  color: whitesmoke;
+  font-weight: bold;
+  font-family: 'Roboto', sans-serif;
+  transition: opacity 0.3s ease;
+}
+
+.btn-pink:hover {
+  background-color:#FA6F66;
+}
